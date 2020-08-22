@@ -2,8 +2,9 @@
 
 ***
 
-```js
-[1] **Collection [Map]** {
+[1] **Collection [Map]**
+
+```js {
 [2]   'adminrole' => [AdminRole],
 [3]   'announce' => [Announce],
 [4]   'antibad' => [AntiBad],
